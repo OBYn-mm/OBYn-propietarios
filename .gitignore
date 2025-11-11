@@ -1,0 +1,15 @@
+# SO
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Se um dia usar bundlers/build
+node_modules/
+dist/
+build/
+
+# Ambiente
+.env
